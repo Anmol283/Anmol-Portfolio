@@ -45,7 +45,7 @@ export default function About() {
             <code className="text-sm sm:text-base text-gray-400 font-mono bg-white/10 px-4 py-2 rounded-md shadow-inner inline-block animate-fade-in">
             
             <br/>
-           I'm a third-year Computer Science Engineering student at Chitkara University, driven by a passion for web development & problem-solving.
+           I'm a final Computer Science Engineering student at Chitkara University, driven by a passion for web development & problem-solving.
               <br />
               <br/>
               As a full-stack developer, I specialize in crafting seamless digital experiences, from intuitive user interfaces to efficient, scalable backends.
@@ -56,7 +56,7 @@ export default function About() {
               <br/>
           </code>
           <p className="text-sm sm:text-base text-muted-foreground">
-               🎓 <strong>CGPA:</strong> 9.25 &nbsp;|&nbsp; <strong>12th:</strong> 91% &nbsp;|&nbsp; <strong>10th:</strong> 94%
+               🎓 <strong>CGPA:</strong> 9.37 &nbsp;|<strong>  SGPA:</strong> 9.91 &nbsp;|&nbsp;<strong>12th:</strong> 91% &nbsp;|&nbsp; <strong>10th:</strong> 94%
           </p>
 
 

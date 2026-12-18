@@ -92,10 +92,10 @@ export default function Tools(){
       {/* Stats Row - Redesigned with glassmorphism */}
   <div className="flex flex-wrap justify-center gap-8 px-4 mb-16">
   {[
-    { label: 'Learning Hours', value: '2000+', textColor: 'text-indigo-400' },
-    { label: 'Projects Built', value: '11+', textColor: 'text-pink-400' },
-    { label: 'Leetcode Questions', value: '350+', textColor: 'text-green-400' },
-    { label: 'Technologies Learnt', value: '20+', textColor: 'text-yellow-400' },
+    { label: 'Learning Hours', value: '4000+', textColor: 'text-indigo-400' },
+    { label: 'Projects Built', value: '13', textColor: 'text-pink-400' },
+    { label: 'Leetcode Questions', value: '550+', textColor: 'text-green-400' },
+    { label: 'Technologies Learnt', value: '30+', textColor: 'text-yellow-400' },
   ].map((stat, index) => (
     <div
       key={index}

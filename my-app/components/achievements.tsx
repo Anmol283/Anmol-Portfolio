@@ -22,12 +22,16 @@ export default function Achievements() {
       icon: "🧩",
       title: "Consistent Coding Journey",
       description:
-       "Solved 350+ LeetCode problems and earned 4+ achievement badges",
+       "Solved 550+ LeetCode problems and earned 8+ achievement badges",
       image: [
         "/achievements/25_100.gif",
         "/achievements/25_50.gif",
         "/achievements/24_50.gif",
-        "/achievements/25_200.gif"
+        "/achievements/25_200.gif",
+        "/achievements/26_50.gif",
+        "/achievements/26_100.gif",
+        "/achievements/365.gif",
+        "/achievements/75.gif"
       ],
     },
     {
@@ -93,7 +97,11 @@ export default function Achievements() {
 
               {/* Right: Images (Single or Multiple) */}
               <motion.div
-                className="flex gap-4 justify-center"
+                className={
+                  Array.isArray(ach.image)
+                    ? "grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-[520px] mx-auto"
+                    : "flex justify-center w-full"
+                }
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
@@ -105,7 +113,7 @@ export default function Achievements() {
                       key={i}
                       src={img}
                       alt={`${ach.title} - ${i + 1}`}
-                      className="w-[22%] md:w-[22%] h-auto rounded-2xl object-cover shadow-lg transition-transform duration-300"
+                      className="w-full h-auto rounded-xl object-contain transition-transform duration-300"
                     />
                   ))
                 ) : (

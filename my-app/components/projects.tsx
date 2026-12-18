@@ -29,6 +29,30 @@ const projects = [
   },
   {
     id: 2,
+    title: "CodeMastery",
+    description: "AI-powered coding platform with real-time code execution, AI guidance, live collaboration, and personalized learning resources.",
+    image: "/projects/CodeMastery.png", // Updated path
+    tags: ["Next.js","Monaco-editor", "Judge0", "Aiven"],
+    category: "Full Stack",
+    icon: <Database className="w-5 h-5" />,
+    gradient: "from-blue-600 to-purple-600",
+    liveUrl: "https://codemastery-ypra.onrender.com/",
+    githubUrl: "https://github.com/Anmol283/CodeMastery"
+  },
+   {
+    id: 3,
+    title: "HireSphere",
+    description: "A remote technical interview platform featuring real-time video interviews, collaborative code editing, and automated candidate evaluation.",
+    image: "/projects/HireSphere.png", // Updated path
+    tags: ["MERN", "Monaco Editor","Stream Video SDK"],
+    category: "MERN Stack",
+    icon: <Database className="w-5 h-5" />,
+    gradient: "from-blue-600 to-purple-600",
+    liveUrl: "https://hire-sphere-remote-interview-platfo-lovat.vercel.app/",
+    githubUrl: "https://github.com/Anmol283/HireSphere-Remote-InterviewPlatform"
+  },
+  {
+    id: 4,
     title: "Elara Regency",
     description: "A full-stack hotel management platform built with Node.js, Express, MongoDB, and EJS.",
     image: "/projects/ElaraRegency.png", // Updated path
@@ -40,7 +64,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/BE_ElaraRegency"
   },
   {
-    id: 3,
+    id: 5,
     title: "E-commerce Mini Store",
     description: "Mini e-commerce app built with Spring Boot microservices & Java, featuring JWT auth, MySQL, and REST APIs for products, cart, and orders.",
     image: "/projects/ecms.png", 
@@ -52,7 +76,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/E-commerceMiniStore"
   }, 
   {
-    id: 4,
+    id: 6,
     title: "Event Sphere",
     description:
       "Full-stack event discovery and management platform with real-time updates, secure authentication, cloud database integration, and organizer tools for seamless event handling.",
@@ -65,7 +89,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/EventSphere"
   },
   {
-    id: 5,
+    id: 7,
     title: "Clean Space Dashboard",
     description: "Terminal-based file organizer and disk monitor with dialog UI, alerts, and real-time stats for Linux users.",
     image: "/projects/csd.jpeg", // needs change
@@ -77,7 +101,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/Clean-Space-Dashboard-Linux"
   },
   {
-    id: 6,
+    id: 8,
     title: "Playlist Management System",
     description: "Console-based Java app to create, edit, and manage your music playlists.",
     image: "/projects/PMS.png", // Fixed path
@@ -89,7 +113,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/PlaylistManagementSystem"
   },
    {
-    id: 7,
+    id: 9,
     title: "PolyVerse - A Translator App",
     description: "Translate across 12+ languages with smart history and a sleek dark UI.",
     image: "/projects/polyverse.png", // Fixed path
@@ -101,7 +125,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/PolyVerse-A-translator-app"
   },
   {
-    id: 8,
+    id: 10,
     title: "Gif-it-up",
     description: "A fun side project — a GIF generator built with Spring Boot and Thymeleaf, letting users create and view custom GIFs right from the browser.",
     image: "/projects/gifitup.png",
@@ -113,7 +137,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/Gif-it-up"
   },
   {
-    id: 9,
+    id: 11,
     title: "OptiFlow",
     description: "A smart task manager with real-time syncing, modern UI, and seamless flow.",
     image: "/projects/optiflow.png", // Fixed path
@@ -125,7 +149,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/OptiFlow"
   },
   {
-    id: 10,
+    id: 12,
     title: "Digital Clock & Weather App",
     description: "Track time and weather instantly with a beautiful, minimal web UI.",
     image: "/projects/Digital_clock_and_weather.png", // Fixed path
@@ -137,7 +161,7 @@ const projects = [
     githubUrl: "https://github.com/Anmol283/Digital-clock-and-Weather-App"
   },
   {
-    id: 11,
+    id: 13,
     title: "Library Management System",
     description: "Efficiently manage physical & digital books with DevOps best practices.",
     image: "/projects/LMS.png", // Fixed path
